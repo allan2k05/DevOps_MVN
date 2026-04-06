@@ -8,6 +8,7 @@ trigger:
 
 pool: Test_Agent
 
+steps:
 - task: Maven@3
   inputs:
     mavenPomFile: 'pom.xml'
