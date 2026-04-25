@@ -6,7 +6,7 @@
 trigger:
 - main
 
-pool: Test_Agent
+pool: devops_pract
 
 steps:
 - task: Maven@3
